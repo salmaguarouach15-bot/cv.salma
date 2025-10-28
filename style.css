@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #cfdbe3;
+}
+
+.cv-container {
+  display: flex;
+  width: 80%;
+  max-width: 1000px;
+  margin: 40px auto;
+  background: white;
+  box-shadow: 0 0 15px rgba(143, 119, 141, 0.1);
+}
+
+.sidebar {
+  background-color: #7c4171;
+  color: white;
+  width: 35%;
+  padding: 30px;
+}
+
+.photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+  border: 3px solid #d3b2cc;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 22px;
+}
+
+.sidebar h3 {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.sidebar section {
+  margin-bottom: 25px;
+}
+
+.sidebar h4 {
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+}
+
+.sidebar p, .sidebar ul li {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.content {
+  width: 65%;
+  padding: 30px;
+}
+
+.content h2 {
+  color: #3f3e3f;
+  border-bottom: 2px solid #000000;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.profile p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.job {
+  margin-bottom: 20px;
+}
+
+.job h3 {
+  color: #2a2525;
+  font-size: 16px;
+}
+
+.job span {
+  font-size: 13px;
+  color: gray;
+}
+
+.job p {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #444;
+}
+
+.projects {
+  margin-top: 20px;
+}
+
+.projects h2 {
+  color: #1f3b57;
+  border-bottom: 2px solid #1f3b57;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.project {
+  margin-bottom: 20px;
+}
+
+.project h3 {
+  color: #1f3b57;
+  font-size: 16px;
+}
+
+.project span {
+  font-size: 13px;
+  color: gray;
+}
+
+.project p {
+  font-size: 13px;
+  margin-top: 5px;
+  color: #444;
+}
+
+.objective {
+  margin-bottom: 25px;
+}
+
+.objective h2 {
+  color: #1f3b57;
+  border-bottom: 2px solid #1f3b57;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.objective p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+.certificates, .activities, .qualities, .references {
+  margin-bottom: 25px;
+}
+
+.certificates h2, .activities h2, .qualities h2, .references h2 {
+  color: #1f3b57;
+  border-bottom: 2px solid #1f3b57;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.certificates ul, .activities ul, .qualities ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.certificates li, .activities li, .qualities li {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 8px;
+}
